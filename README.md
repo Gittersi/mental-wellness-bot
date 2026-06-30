@@ -140,7 +140,7 @@ Check:    Agent replies with security warning.
    git add .
    git commit -m "Initial commit: mental-wellness-bot ADK agent"
    git branch -M main
-   git remote add origin https://github.com/Gittersi/mental-wellness-bot.git
+   git remote add origin https://github.com/<your-username>/mental-wellness-bot.git
    git push -u origin main
    ```
 
